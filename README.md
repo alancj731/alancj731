@@ -1,40 +1,95 @@
-# Hi there, I'm Jian! 👋
+<div align="center">
 
-Welcome to my GitHub profile! I'm a software engineer passionate about 🤖 machine learning and  📈 data science.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:0891B2&height=200&section=header&text=JIAN%20CHEN&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=DATA%20%7C%20ENGINEERING%20%7C%20INTELLIGENCE&descSize=15&descAlignY=58&animation=fadeIn" width="100%" />
 
-## 🚀 About Me
+# Hi, I'm Jian 👋
 
-- 🔭 **Currently working on**: <a href="https://wp.outreachgenius.ai" target="_blank">*Outreach Genius*</a>
+### AI & Data Engineer | Data Science | Full Stack
 
-- 🌱 **Currently learning**: <a href="https://www.langchain.com/" target="_blank">*Lang Chain*</a>&nbsp;&nbsp;<a href="https://huggingface.co/learn/deep-rl-course/en/unit3/deep-q-algorithm" target="_blank">*Deep Q-Learning*</a>
+**Turning data into intelligence, and ideas into innovation.**
 
-- 👯 **Looking to collaborate on**: *quantitative trading algorithms*
+<br/>
 
-- 📫 **How to reach me**: <a href="mailto:winnipegdatafan@gmail.com">*winnipegdatafan@gmail.com*</a>
+<a href="https://me.winnipegdatafan.com">
+  <img src="https://img.shields.io/badge/🌐_Portfolio-me.winnipegdatafan.com-0891B2?style=for-the-badge" />
+</a>
+<a href="https://github.com/alancj731">
+  <img src="https://img.shields.io/badge/GitHub-alancj731-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="mailto:winnipegdatafan@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-- ⚡ **Fun fact**: My favorite movie is <a href="https://en.wikipedia.org/wiki/The_Matrix" target="_blank">***The Matrix***</a>
+</div>
 
-- 💬 **Ask me about**:
-&nbsp;&nbsp;&nbsp;
-<a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://assets.vercel.com/image/upload/front/assets/design/nextjs-white-logo.svg" alt="nextjs" width="40" height="40" /> </a>
-&nbsp;&nbsp;
-<a href="https://angular.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" alt="angular" width="40" height="40" /></a>
-&nbsp;&nbsp;
-<a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://expressjs.com/images/logos/express-kawaii.webp" alt="express" width="40" height="40"/> </a>
-&nbsp;&nbsp;
-<a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://avatars.githubusercontent.com/u/28507035?s=48&amp;v=4" alt="nest js" width="40" height="40"> </a>
-&nbsp;&nbsp;
-<a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" alt="dotnet" width="40" height="40" /></a>
-&nbsp;&nbsp;
-</a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a>
-&nbsp;&nbsp;
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
-&nbsp;&nbsp;
-<a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40" /></a>
-&nbsp;&nbsp;
-<a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a>
-&nbsp;&nbsp;
+---
 
+## 🧭 About Me
 
-## Visit my Blog 
-Check it here: <a href="https://alancj731.github.io/myblog" target="_blank">✍️</a>
+I'm a software engineer passionate about building intelligent applications and scalable data platforms.
+
+I enjoy working across the entire data lifecycle — from collecting and processing raw data to building analytical models and delivering actionable insights.
+
+My primary interests include:
+
+- ⚙️ **Data Engineering:** Distributed systems, streaming pipelines, data warehouses and lakehouses.
+- 📊 **Data Science & Analytics:** Statistical analysis, predictive modeling and business intelligence.
+- 🤖 **AI & Machine Learning:** LLM applications, intelligent agents and reinforcement learning.
+- 📈 **Quantitative Finance:** Financial data analysis, algorithmic trading and predictive modeling.
+
+---
+
+## 🚀 Current Focus
+
+| Area | Focus |
+|---|---|
+| Data Engineering | Kafka, Snowflake, dbt, Airflow, Microsoft Fabric |
+| Analytics | Power BI, DAX, PySpark, SQL |
+| AI Engineering | LangGraph, LLMs, MCP, AI agents |
+| Machine Learning | Predictive modeling, reinforcement learning |
+| Quantitative Finance | Financial time series and trading strategies |
+
+- 🔭 **Building:** [Outreach Genius](https://wp.outreachgenius.ai) — AI-powered outreach and automation.
+- 🌱 **Exploring:** Modern data architectures, AI agents and machine learning.
+- 🤝 **Interested in:** Collaborating on data engineering, AI and quantitative finance projects.
+
+---
+
+## ⭐ Featured Projects
+
+Projects demonstrating my work across data engineering, analytics and AI.
+
+### ⚙️ Data Engineering & Analytics
+
+| Project | Description | Technologies |
+|---|---|---|
+| [E-commerce Data Platform](https://github.com/alancj731/kafka-snowflake-dbt-workflow) | End-to-end streaming data pipeline and analytics platform | Kafka, Snowflake, dbt, Airflow |
+| [Fabric Bike-Share Analytics](https://github.com/alancj731/microsoft-fabric-bikeshare) | Lakehouse architecture and batch/real-time analytics | Microsoft Fabric, PySpark, Power BI |
+| [Northwind Commercial Analytics](https://github.com/alancj731/powerbi-northwind-commercial-analytics) | Business intelligence and financial analytics | Power BI, DAX, Power Query |
+
+### 🤖 AI & Software Engineering
+
+| Project | Description | Technologies |
+|---|---|---|
+| [LangGraph Multi-Agent Team](https://github.com/alancj731/multiagents-with-langgragh) | Multi-agent orchestration and intelligent workflows | Python, LangGraph, LLMs |
+| [ModelT](https://github.com/alancj731/ModelT) | Terminal-based AI coding agent | TypeScript, Claude, OpenAI-compatible APIs |
+
+<div align="center">
+
+<a href="https://me.winnipegdatafan.com/projects">
+  <img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-Visit_My_Portfolio-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+## 🛠️ Technology Stack
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,typescript,cs,java,cpp&theme=dark" />
+
+### Data Engineering & Dat
