@@ -61,6 +61,30 @@ My interests include:
 
 ---
 
+# 📈 GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=alancj731&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alancj731&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=alancj731&theme=tokyonight&hide_border=true" />
+
+</div>
+
+## 🐍 Contribution Journey
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/alancj731/alancj731/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%" />
+
+</div>
+
+---
+
 # 🌟 Featured Projects
 
 ## ⚙️ Data Engineering & Analytics
@@ -220,30 +244,6 @@ An intelligent HR onboarding workflow that connects document processing, AI-assi
 ### ☁️ Cloud & DevOps
 
 **Tools:** AWS · Azure · Docker · Kubernetes · Git · CI/CD
-
----
-
-# 📈 GitHub Activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=alancj731&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alancj731&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=alancj731&theme=tokyonight&hide_border=true" />
-
-</div>
-
-## 🐍 Contribution Journey
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/alancj731/alancj731/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%" />
-
-</div>
 
 ---
 
