@@ -2,7 +2,17 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,40:312E81,100:0D9488&height=220&section=header&text=JIAN%20CHEN&fontSize=58&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=AI%20%26%20DATA%20ENGINEERING%20%7C%20INTELLIGENT%20AUTOMATION&descAlignY=60&descSize=16" width="100%" />
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:0D9488&height=200&section=header&text=JIAN%20CHEN&fontSize=55&fontColor=FFFFFF&animation=fadeIn" width="100%" />
+
+<br/>
+
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=2DD4BF&center=true&vCenter=true&width=650&lines=Building+data-driven+solutions;Engineering+intelligent+workflows;Turning+data+into+business+value;Exploring+AI%2C+analytics+%26+automation" alt="Typing SVG" />
+</a>
+
+</div>
 
 <br/>
 
