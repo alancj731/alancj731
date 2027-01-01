@@ -2,15 +2,11 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:0D9488&height=200&section=header&text=JIAN%20CHEN&fontSize=55&fontColor=FFFFFF&animation=fadeIn" width="100%" />
+<img src="./assets/crane.gif" alt="A red-crowned crane flying over ink-wash mountains, in Chinese ink painting style" width="100%" />
 
 <br/><br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=2DD4BF&center=true&vCenter=true&width=650&lines=Building+data-driven+solutions;Engineering+intelligent+workflows;Turning+data+into+business+value;Exploring+AI%2C+analytics+%26+automation" alt="Typing Animation" />
-
-<br/><br/>
-
-<img src="./assets/crane.gif" alt="A red-crowned crane flying over ink-wash mountains, in Chinese ink painting style" width="100%" />
 
 </div>
 
