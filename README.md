@@ -211,9 +211,20 @@ An intelligent HR onboarding workflow that connects document processing, AI-assi
 
 <p>
   <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,docker,aws,azure&theme=dark" />
+  <img src="./assets/icons/airflow.svg" alt="Apache Airflow" height="48" />
+  <img src="./assets/icons/dbt.svg" alt="dbt" height="48" />
 </p>
 
-**Data & Analytics:** Microsoft Fabric · Power BI · Snowflake · Apache Kafka · Apache Airflow · dbt · PySpark · ClickHouse
+### 📊 Data & Analytics
+
+<p>
+  <img src="./assets/icons/fabric.svg" alt="Microsoft Fabric" title="Microsoft Fabric" height="48" />
+  <img src="./assets/icons/powerbi.svg" alt="Power BI" title="Power BI" height="48" />
+  <img src="./assets/icons/snowflake.svg" alt="Snowflake" title="Snowflake" height="48" />
+  <img src="./assets/icons/kafka.svg" alt="Apache Kafka" title="Apache Kafka" height="48" />
+  <img src="./assets/icons/spark.svg" alt="PySpark" title="PySpark" height="48" />
+  <img src="./assets/icons/clickhouse.svg" alt="ClickHouse" title="ClickHouse" height="48" />
+</p>
 
 ### 🌐 Software Development
 
