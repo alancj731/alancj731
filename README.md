@@ -2,17 +2,13 @@
 
 <div align="center">
 
-# Hi, I'm Jian 👋
+### Hi, I'm Jian 👋
 
 <img src="./assets/crane.gif" alt="A red-crowned crane flying over ink-wash mountains, in Chinese ink painting style" width="100%" />
 
-</div>
-
----
-
 ### AI & Data Engineer | Business Intelligence | Process Automation
 
-Turning data into intelligence, and ideas into innovation.
+</div>
 
 <p align="center">
   <a href="https://me.winnipegdatafan.com">
